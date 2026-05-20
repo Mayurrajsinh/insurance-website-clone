@@ -118,7 +118,7 @@ function Faqsec() {
             <AccordionItem value="item-2">
               <AccordionTrigger className= "text-lg font-semibold">Cashless Claim vs. Reimbursement Claim: Which is better?</AccordionTrigger>
               <AccordionContent className="text-base text-gray-700 leading-relaxed">
-                A cashless claim is typically more convenient, as Amax insurance directly settles the hospital bill without requiring any upfront payments from you, allowing you to focus on recovery. Reimbursement claims require you to pay the bills first and then apply for reimbursement, which can take additional steps and processing time.
+                A cashless claim is typically more convenient, as kismatech insurance directly settles the hospital bill without requiring any upfront payments from you, allowing you to focus on recovery. Reimbursement claims require you to pay the bills first and then apply for reimbursement, which can take additional steps and processing time.
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value="item-3">

@@ -6,7 +6,7 @@ import ItemsBox from "@/Components/ItemsBox"; // ✅ reusable box
 
 function Home() {
   const tabItems = [
-    { value: "personal", label: "Account", content: "Make changes to your account here." },
+    // { value: "personal", label: "Account", content: "Make changes to your account here." },
     { value: "commercial", label: "Commercial", content: "Change your password here." },
     { value: "msme", label: "MSME", content: "Change your password here." },
     { value: "Govt Schemes", label: "Govt Schemes", content: "Change your password here." },

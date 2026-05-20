@@ -6,7 +6,7 @@ function Health_insurance() {
     <>
       <h1>Comprehensive Health Insurance Plans in One Place</h1>
       <p>Compare & Choose from a wide range of plans specially curated for your Health</p>
-      <div className='flex justify-center items-center gap-50'>
+      <div className='flex justify-center items-center gap-50ddddddddd'>
             <div className='w-100 h-fit border border-black m-10'>
           <div className="w-fit rounded-sm flex gap-3 m-8 bg-yellow-300 font-bold">
             <Link

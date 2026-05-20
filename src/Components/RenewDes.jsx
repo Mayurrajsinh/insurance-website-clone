@@ -49,13 +49,13 @@ function RenewDes() {
          <div className="flex flex-col justify-center items-center  w-[98%] h-auto p-4 ">
             <h1 className="text-2xl font-bold my-3">What is Bike Insurnace</h1>
             <p>Bike insurance or two wheeler insurance is an insurance policy that covers you against damages to your two-wheeler due to accidents, natural/man-made disasters, fire, and theft. The motorcycle insurance policy also provides law-mandated coverage against third-party liabilities such as damage to another person’s vehicle/property or injuries/death of a third party caused due to the insured two-wheeler. You can buy or do bike insurance renewal to get coverage for motorcycles, scooters, mopeds, etc.</p>
-            <h1 className="text-2xl font-bold leading-relaxed my-6">Features of Amax Two wheeler Insurance Policy</h1>
+            <h1 className="text-2xl font-bold leading-relaxed my-6">Features of kismatech Two wheeler Insurance Policy</h1>
             <div className="overflow-x-auto">
                 <table className="w-full table-fixed border border-gray-500 rounded-lg">
                     <thead className="bg-blue-100 text-[#253858]">
                     <tr className="text-center">
                         <th className="w-1/2 px-4 py-3 text-xl font-bold border-r border-gray-500">Key Feature</th>
-                        <th className="w-1/2 px-4 py-3 text-xl font-bold">Amax Advantage</th>
+                        <th className="w-1/2 px-4 py-3 text-xl font-bold">kismatech Advantage</th>
                     </tr>
                     </thead>
                     <tbody className="text-center text-lg text-gray-800">

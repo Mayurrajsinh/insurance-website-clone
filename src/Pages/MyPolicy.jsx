@@ -36,7 +36,7 @@ function MyPolicy() {
     {
       icon: 'https://www.tataaig.com/s3/Group_10767_40825a8834.svg',
       title: 'Email:',
-      detail: 'contact@amaxinsuranceservices.com',
+      detail: 'support@kismatech.in'+' '+', '+ 'infokismatech@gmail.com',
     },
   ];
 

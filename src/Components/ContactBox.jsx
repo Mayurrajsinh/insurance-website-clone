@@ -8,7 +8,7 @@ function ContactBox() {
         <div className=" contact flex gap-6">
           {[
             { img: 'Images/Mobilenumber.svg', title: 'Dial Our Toll Free Number', des: '1800-209-5858' },
-            { img: 'Images/Email-id.svg', title: 'Email us on', des: 'amax@insuranceservice.com' },
+            { img: 'Images/Email-id.svg', title: 'Email us on', des: 'support@kismatech.in' },
           ].map(({ img, title, des }, i) => (
             <div
               key={i}

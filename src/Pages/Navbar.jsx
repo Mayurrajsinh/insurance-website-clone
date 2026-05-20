@@ -53,8 +53,8 @@ function Navbar() {
   return (
     <>
     <div className="flex justify-between items-center h-22 px-1 border-b border-b-blue-100 z-50 sticky -top-0  w-full bg-white">
-      <Link to = "/" className="logo h-16 w-16 block">
-        <img src="/Images/AMAX.png" className='h-full w-full object-contain' alt="Logo" />
+      <Link to = "/" className="logo h-50 w-50 block">
+        <img src="/Images/kismatech.png" className='h-full w-full object-contain' alt="Logo" />
       </Link>
 
       {/* Hamburger for mobile */}
@@ -78,11 +78,11 @@ function Navbar() {
                 <h3 className="font-semibold text-base mb-2">Person</h3>
                 <ul className="space-y-1 text-sm pl-2">
                   <li><Link to="/car-insurance">Car Insurance</Link></li>
-                  <li><Link to="/bike-insurance">Bike Insurance</Link></li>
+                  <li><Link to="/">Bike Insurance</Link></li>
                   <li><Link to="/auto-rickshaw-insurance">Auto Rickshaw Insurance</Link></li>
                   <li><Link to="/commercial-vehicle">Commercial Vehicle</Link></li>
                   <li><Link to="/international-travel">International Travel</Link></li>
-                  <li><Link to="/">Amax Medicare</Link></li>
+                  <li><Link to="/">kismatech Medicare</Link></li>
                 </ul>
               </div>
 
@@ -99,7 +99,7 @@ function Navbar() {
                 <h3 className="font-semibold text-base mb-2">Renew</h3>
                 <ul className="space-y-1 text-sm pl-2">
                   <li><Link to="/service/car-insurance">Car Insurance</Link></li>
-                  <li><Link to="/service/bike-insurance">Bike Insurance</Link></li>
+                  <li><Link to="/">Bike Insurance</Link></li>
                 </ul>
               </div>
 
@@ -158,8 +158,8 @@ function Navbar() {
                 <h3 className="font-semibold text-sm">Motor Insurance</h3>
               </div>
               <ul className="text-sm space-y-1">
-                <li><Link to="/car-insurance">Car Insurance</Link></li>
-                <li><Link to="/bike-insurance">Bike Insurance</Link></li>
+                <li><Link to="/">Car Insurance</Link></li>
+                <li><Link to="/">Bike Insurance</Link></li>
               </ul>
             </div>
 
@@ -171,7 +171,7 @@ function Navbar() {
               </div>
               <ul className="text-sm space-y-1">
                 <li><Link to="/international-travel">International Travel</Link></li>
-                <li><Link to="/student-travel">Student Travel</Link></li>
+                <li><Link to="/">Student Travel</Link></li>
               </ul>
             </div>
 
@@ -182,8 +182,8 @@ function Navbar() {
                 <h3 className="font-semibold text-sm">Health Insurance</h3>
               </div>
               <ul className="text-sm space-y-1">
-                <li><Link to="">Amax Medicare</Link></li>
-                <li><Link to="/medicare-plus">Medicare Plus</Link></li>
+                <li><Link to="">kismatech Medicare</Link></li>
+                <li><Link to="/">Medicare Plus</Link></li>
               </ul>
             </div>
           </DropdownMenuContent>
@@ -197,8 +197,8 @@ function Navbar() {
             <ChevronDown size={16} />
           </DropdownMenuTrigger>
           <DropdownMenuContent className="w-[240px] mt-2 p-2">
-            <DropdownMenuItem asChild><Link to="/marine-cargo">Marine Cargo</Link></DropdownMenuItem>
-            <DropdownMenuItem asChild><Link to="/group-health">Group Health</Link></DropdownMenuItem>
+            <DropdownMenuItem asChild><Link to="/">Marine Cargo</Link></DropdownMenuItem>
+            <DropdownMenuItem asChild><Link to="/">Group Health</Link></DropdownMenuItem>
           </DropdownMenuContent>
         </DropdownMenu>
 
@@ -219,7 +219,7 @@ function Navbar() {
        <DropdownMenu>
         <DropdownMenuTrigger className="cursor-pointer px-4 py-2 rounded-full hover:bg-blue-100 flex items-center gap-1">
           <CalendarPlus size={16} />
-          navClaim
+          NewClaim
           <ChevronDown size={16} />
         </DropdownMenuTrigger>
         <DropdownMenuContent className="mt-2 p-4 bg-white shadow-lg rounded-lg w-[600px]">

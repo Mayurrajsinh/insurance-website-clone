@@ -18,7 +18,6 @@ function AdminDesk() {
             { icon: BriefcaseBusiness, label: "Renewals" },
             { icon: Banknote, label: "Payments" },
             { icon: BellRing, label: "Notifications" },
-            { icon: UsersRound, label: "Sub Admin" },
             { icon: Settings, label: "Settings" },
             ].map((item, index) => (
             <li

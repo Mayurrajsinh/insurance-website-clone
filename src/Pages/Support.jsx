@@ -108,7 +108,7 @@ function Support() {
                 </div>
                 {/* <div className="flex justify-end">
                     <a
-                        href="https://www.amaxinsurance.com/about-us/customer-service.html"
+                        href="https://www.kismatech.in/"
                         className="inline-block bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition"
                     >
                         Connect Now
@@ -132,7 +132,7 @@ function Support() {
                 <h5 className="text-lg font-semibold text-gray-700">Dear Valued Customer,</h5>
                 <p>Thank you for placing your trust in us.</p>
                 <p>
-                    Amax Insurance General Insurance has always been known as a forward-looking, customer-centric organization.
+                    kismatech Insurance General Insurance has always been known as a forward-looking, customer-centric organization.
                     We take immense pride in the spirit of service and the culture of keeping the customer first in our scheme of things.
                 </p>
                 <p>
@@ -179,12 +179,12 @@ function Support() {
                     If after having followed level 1, 2, 3 and 4 your issue remains unresolved, you may approach the Insurance Ombudsman for Redressal.
                     Kindly find your nearest Ombudsman office at{" "}
                     <a
-                    href="https://www.cioins.co.in/Ombudsman"
+                    href="https://www.kismatech.in/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-blue-600 no-underline hover:text-blue-800"
                     >
-                    https://www.cioins.co.in/Ombudsman
+                    https://www.kismatech.in/
                     </a>
                 </p>
 
@@ -206,10 +206,10 @@ function Support() {
                     We make efforts to keep our communication complete and provide solutions that are satisfactory, however, if you are still not satisfied with the solutions provided, or have some feedback for us,
                     write to me directly at{" "}
                     <a
-                    href="mailto:head.customerservice@amaxinsurance.co.in"
+                    href="mailto:infokismatech@gmail.com"
                     className="text-blue-600 no-underline hover:text-blue-800"
                     >
-                    head.customerservice@amaxinsurance.co.in
+                    support@kismatech.in    &  infokismatech@gmail.com
                     </a>
                 </p>
             </div>

@@ -36,7 +36,7 @@ const detailss = [
     },
     {
       title: "Group Companies",
-      Links: ["Amax Group"],
+      Links: ["kismatech"],
     },
   ];
 
@@ -64,7 +64,7 @@ function Footer() {
         <footer className='h-full w-full px-1'>
             <div className="upper-footer  my-2 flex items-center justify-between gap-1">
             <div className="logo h-32 aspect-square">
-                <img src="/AMAX.png " className='' alt="" />
+                <img src="/kismatech.png " className='' alt="" />
             </div>
             <h4 className='font-bold flex justify-start'>Disclaimer</h4>
             <div className="link text-right">
@@ -79,7 +79,7 @@ function Footer() {
             <div className="bottom-footer ">
                 <p className='text-sm'>
                     <span className='text-blue-400'>
-                    Notwithstanding my telephone/mobile is registered with NDNC and or notwithstanding the Telecom Regulatory Authority of India [TRAI] restrictions/guidelines on unsolicited telecalls, by my accessing this web site and leaving the site half way enquiring/verify amax Allianz General Insurance Co. Ltd's (BAGIC) products/services and or my making a request to call me back, it is deemed that I have expressly authorized BAGIC and or I am hereby authorizing BAGIC to call me back or send me text messages for solicitation and procurement of various insurance products and services of BAGIC. In this regard I shall not have any complaint nor complain to TRAI as to any alleged unsolicited calls by BAGIC to me.
+                    Notwithstanding my telephone/mobile is registered with NDNC and or notwithstanding the Telecom Regulatory Authority of India [TRAI] restrictions/guidelines on unsolicited telecalls, by my accessing this web site and leaving the site half way enquiring/verify kismatech Allianz General Insurance Co. Ltd's (BAGIC) products/services and or my making a request to call me back, it is deemed that I have expressly authorized BAGIC and or I am hereby authorizing BAGIC to call me back or send me text messages for solicitation and procurement of various insurance products and services of BAGIC. In this regard I shall not have any complaint nor complain to TRAI as to any alleged unsolicited calls by BAGIC to me.
                     </span>
                     <br />
                     <span>
@@ -92,7 +92,7 @@ function Footer() {
                 <div className="flex justify-between items-center bg-blue-500 text-blue-200 py-2 px-4">
                   {/* Left: Copyright */}
                   <div className="text-sm">
-                    © Copyright 2025 Bajaj Allianz - All Rights Reserved
+                    © Copyright 2025 kismatech - All Rights Reserved
                   </div>
 
                   {/* Right: Social Icons */}

@@ -34,7 +34,7 @@ function Assistance() {
                 </div>
                 <div className="flex justify-end">
                     <a
-                        href="https://www.amaxinsurance.com/about-us/customer-service.html"
+                        href="https://www.kismatech.in/"
                         className="inline-block bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition"
                     >
                         Connect Now

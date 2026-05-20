@@ -16,7 +16,7 @@ const heightLink = {
 
 
 function internationaltravel() {
-  const whyAmax =[
+  const whykismatech =[
     {
       icon : <Stethoscope className="w-8 h-8 text-blue-600" />,
       title : 'No health checkup required',
@@ -68,9 +68,9 @@ function internationaltravel() {
         <div className="grid grid-cols-2 justify-center mx-20">
           <div className="grid grid-cols-1 sm:grid-cols-1 gap-4 w-130 mt-3">
             <h1 className='font-bold text-3xl'>Travel without any worries,plans starting <span className='text-violet-500'>₹30 per day</span></h1>
-            <h5 className='font-bold text-lg mt-12 mb-3'>Why Amax Insurance?</h5>
+            <h5 className='font-bold text-lg mt-12 mb-3'>Why kismatech Insurance?</h5>
             {
-              whyAmax.map((item , index) => (
+              whykismatech.map((item , index) => (
                 <div key={index} className= "flex items-center gap-4">
                   {item.icon}
                   <div>
